@@ -14,9 +14,15 @@ On the root folder of the project are configuration files and folders, index.htm
 dist/ Contains distribution files like index.html for distribution and its associated javascript files.
 
 src Contains the index.js which has the main loop of the game and the intialization of the game.
+
 src/globals Contains global objects that are used on many different parts of the game.
+
 src/neuron Contains auxiliar algorithms like noise functions or base objects for other parts of the game.
-src/screens Contains the screens and screenStack object that are called on the main lopp.
+
+src/screens Contains the screens and screenStack object that are called on the main loop.
+
 src/game_menu Contains the menus of the game.
+
 src/world_map Contains everything related to the world map, like the worldGenerator or the worldDrawer objects.
+
 src/resources Contains the logic of different resources of the game like the wild life or the natural resources of the wolrd.
