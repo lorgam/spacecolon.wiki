@@ -1,6 +1,4 @@
-# Design
-
-Right now this is a protoype wich lacks lots of features, the focus of this development is the functionality of the game and aesthetic decisions will be taken when the main features of the game work.
+This is a protoype wich lacks lots of features, the focus of this development is the functionality of the game and aesthetic decisions will be taken when the main features of the game work.
 
 ## Principles
 
