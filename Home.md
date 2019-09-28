@@ -1,3 +1,3 @@
 ## spacecolon wiki!
 
-spacecolon is a Colonization in space with multiple endings made in Javascript.
+spacecolon is a Colonization-like game in space with multiple endings made in Javascript.
